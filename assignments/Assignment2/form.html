@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <h2>Simple Form</h2>
+    <form>
+        <label>First Name:</label>
+        <input type="text" name="Firstname" placeholder="First name" required>
+        <br/>
+
+        <label>Last Name:</label>
+        <input type="text" name="lastname" placeholder="Last name" required>
+        <br/>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Email" required>
+        <br/>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone" placeholder="+91" required>
+        <br/>
+
+        <label>Password:</label>
+        <input type="password" name="password" placeholder="Password" required>
+        <br/>
+
+        <label>Address:</label>
+        <textarea name="address" rows="2" cols="20"></textarea>
+        <br/>
+
+        <label>Select Course:</label>
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option value="CS">CS</option>
+            <option value="IT">IT</option>
+            <option value="AI">AI</option>
+            <option value="ENTC">ENTC</option>
+        </select>
+        <br/>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
