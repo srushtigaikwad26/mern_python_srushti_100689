@@ -1,0 +1,64 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    text-align: center;
+}
+
+h1 {
+    background-color: navy;
+    color: white;
+    padding: 25px;
+    margin: 0;
+}
+
+nav {
+    background-color: #333;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 18px;
+}
+
+h2 {
+    color: navy;
+    margin-top: 30px;
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: navy;
+    color: white;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 12px;
+}
+
+.course {
+    color: black;
+}
+
+#registerLink {
+    color: blue;
+    font-size: 18px;
+}
+
+footer {
+    background-color: navy;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+}
